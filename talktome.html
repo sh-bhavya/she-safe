@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>She Safe - Talk to Me</title>
+    <link rel="stylesheet" href="talktome.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Left Side: Buttons -->
+        <div class="left-panel">
+            <h1>She Safe - Talk to Me</h1>
+            <button class="btn" onclick="openModal('callModal')">📞 Talk to Someone</button>
+            <button class="btn" onclick="startVideo()">🎥 Record Video</button>
+            <button class="btn" onclick="openModal('audioModal')">🔊 Play Audio</button>
+        </div>
+
+        <!-- Right Side: Sliding Crime Images -->
+        <div class="right-panel">
+            <div class="crime-slider">
+                <img src="crime scene1.jpg" alt="Crime Scene">
+                <img src="crime scene2.jpg" alt="Crime Scene">
+                <img src="crime scene3.jpg" alt="Crime Scene">
+                <img src="crime4.jpg" alt="Crime Scene">
+            </div>
+        </div>
+    </div>
+
+    <!-- Call Modal -->
+    <div id="callModal" class="modal">
+        <div class="modal-content">
+            <h2>Whom do you want to call?</h2>
+            <input type="text" placeholder="Enter phone number">
+            <button class="btn">Call Parent</button>
+            <button class="btn">Call Cyber Cell</button>
+            <button class="btn close-btn" onclick="closeModal('callModal')">Close</button>
+        </div>
+    </div>
+
+    <!-- Video Modal -->
+    <div id="videoModal" class="modal">
+        <div class="modal-content">
+            <h2>Recording...</h2>
+            <video id="videoElement" autoplay></video>
+            <button class="btn stop-btn" onclick="stopVideo()">Stop Recording</button>
+            <button class="btn close-btn" onclick="closeModal('videoModal')">Close</button>
+        </div>
+    </div>
+
+    <!-- Audio Modal -->
+    <div id="audioModal" class="modal">
+        <div class="modal-content">
+            <h2>Select an Audio</h2>
+            <button class="btn" onclick="playAudio('audio1.mp3')">Audio 1</button>
+            <button class="btn" onclick="playAudio('audio2.mp3')">Audio 2</button>
+            <audio id="audioPlayer" controls></audio>
+            <button class="btn close-btn" onclick="closeModal('audioModal')">Close</button>
+        </div>
+    </div>
+
+    <script src="talktome.js"></script>
+</body>
+</html>

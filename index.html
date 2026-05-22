@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SheSafe</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=SUSE:wght@100..800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="index.css">
+</head>
+<body class="bg-pink-100">
+    <div class="flex flex-col md:flex-row h-screen">
+        <!-- Sidebar -->
+        <div class="sidebar">
+            <nav class="space-y-4">
+                <a class="flex items-center space-x-2" href="#"><i class="fas fa-home"></i><span>Home</span></a>
+                <a class="flex items-center space-x-2" href="profile.html"><i class="fas fa-user"></i><span>Profile</span></a>
+                <a class="flex items-center space-x-2" href="parental info.html"><i class="fas fa-users"></i><span>My Guardians</span></a>
+                <a class="flex items-center space-x-2" href="defence.html"><i class="fas fa-shield-alt"></i><span>Self-Defence</span></a>
+                <a class="flex items-center space-x-2" href="login.html"><i class="fas fa-sign-in-alt"></i><span>Login</span></a>
+            </nav>
+        </div>
+
+        <!-- Main Content -->
+        <div class="flex-1 p-8 overflow-auto">
+            <div class="flex justify-between items-center mb-8 bg-pink-700 text-gray-200 p-4 rounded">
+                <div class="flex items-center space-x-4">
+                    <div class="flex items-center space-x-1 hover-effect p-2 rounded notification-bell">
+                        <i class="fas fa-bell"></i>
+                        <span class="notification-count">3+</span>
+                        <div class="dropdown">
+                            <a href="#">Notification 1</a>
+                            <a href="#">Notification 2</a>
+                            <a href="#">Notification 3</a>
+                        </div>
+                    </div>
+                    <div class="flex items-center space-x-1 hover-effect p-2 rounded" id="messageButton">
+                        <i class="fas fa-comments"></i><span>7</span>
+                    </div>
+                </div>
+                <div class="flex items-center space-x-2 hover-effect p-2 rounded">
+                    <span>SHE</span>
+                    <img src="https://storage.googleapis.com/a1aa/image/6w98HZNGXhaYC70_vIe-i0nclTIRyFy37wP-9rCvEck.jpg" alt="User profile picture" class="rounded-full" width="30" height="30">
+                </div>
+            </div>
+
+            <div class="text-center mb-8">
+                <h1 class="text-4xl font-bold text-pink-700">Welcome to SheSafe</h1>
+            </div>
+
+            <div class="flex justify-center space-x-4 mb-8">
+                <button class="bg-red-700 text-white px-6 py-2 rounded button-hover flex items-center space-x-2" id="alertButton">
+                    <i class="fas fa-exclamation-triangle"></i><span>ALERT</span>
+                </button>
+                <a href="talktome.html">
+                    <button class="bg-blue-700 text-white px-6 py-2 rounded button-talk flex items-center space-x-2">
+                        <i class="fas fa-comments"></i><span>TALK TO ME</span>
+                    </button>
+                </a>
+                <button class="bg-green-700 text-white px-6 py-2 rounded button-share flex items-center space-x-2" id="shareLocationButton">
+                    <i class="fas fa-map-marker-alt"></i><span>SHARE LOCATION</span>
+                </button>
+                <a href="map.html">
+                    <button class="bg-green-700 text-white px-6 py-2 rounded button-hover flex items-center space-x-2">
+                        <i class="fas fa-route"></i><span>SAFEST ROUTE</span>
+                    </button>
+                </a>
+            </div>
+
+            <div class="flex justify-center">
+                <img src="https://storage.googleapis.com/a1aa/image/HON2hyv8EXhdtcmJwmT5WAgoAare7603uJ6XJxogbNY.jpg" alt="Women safety illustration" class="rounded" width="400" height="300">
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-pink-700 text-white text-center p-4 mt-8">
+        <p>&copy; 2025 SheSafe | Empowering Women’s Safety</p>
+        <div class="flex justify-center space-x-4 mt-2">
+            <a href="#" class="hover:underline">Privacy Policy</a>
+            <a href="#" class="hover:underline">Terms of Service</a>
+            <a href="#" class="hover:underline">Contact Us</a>
+        </div>
+    </footer>
+
+    <script src="index.js"></script>
+</body>
+</html>

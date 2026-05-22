@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SheSafe - Profile</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/react@18/umd/react.development.js"></script>
+    <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+</head>
+<body class="bg-gray-900 flex items-center justify-center h-screen text-white">
+    <div id="root"></div>
+
+    <script type="text/babel">
+        function SheSafeProfile() {
+            const [locationEnabled, setLocationEnabled] = React.useState(false);
+
+            const toggleLocation = () => {
+                setLocationEnabled(!locationEnabled);
+                alert(locationEnabled ? "📍 Live Location Disabled" : "📍 Live Location Enabled");
+            };
+
+            return (
+                <div className="bg-gray-800 p-6 rounded-xl shadow-lg w-96 text-center border border-pink-500">
+                    {/* Profile Picture */}
+                    <div className="relative">
+                        <img src="piracy.jpg" alt="Profile" className="mx-auto w-24 h-24 rounded-full border-4 border-pink-500 shadow-md" />
+                        <span className="absolute top-2 right-12 bg-green-500 w-4 h-4 rounded-full border-2 border-gray-800"></span>
+                    </div>
+
+                    {/* User Info */}
+                    <h2 className="text-2xl font-bold text-pink-400 mt-2">Yashaswi Shukla</h2>
+                    <p className="text-gray-300">📞 +91 9876543210</p>
+                    <p className="text-gray-400 text-sm">🆘 Emergency Contact: <span className="text-pink-300">+91 9998887776</span></p>
+
+                    {/* Live Location Toggle */}
+                    <div className="mt-5">
+                        <button 
+                            className={`px-4 py-2 w-full rounded-full text-lg font-semibold transition shadow-md ${locationEnabled ? 'bg-gray-700' : 'bg-blue-500 hover:bg-blue-600'}`} 
+                            onClick={toggleLocation}
+                        >
+                            {locationEnabled ? "❌ Disable Live Location" : "📍 Enable Live Location"}
+                        </button>
+                    </div>
+
+                    {/* Navigation Buttons (Can be Linked to Other Features) */}
+                    <div className="mt-4 flex justify-around">
+                        <button className="bg-gray-700 hover:bg-gray-600 px-3 py-2 rounded-lg text-sm">🔍 Nearby Safe Places</button>
+                        <button className="bg-gray-700 hover:bg-gray-600 px-3 py-2 rounded-lg text-sm">📜 Safety Tips</button>
+                    </div>
+                </div>
+            );
+        }
+
+        ReactDOM.createRoot(document.getElementById("root")).render(<SheSafeProfile />);
+    </script>
+</body>
+</html>
